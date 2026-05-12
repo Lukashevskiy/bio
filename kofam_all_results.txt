@@ -1,0 +1,604 @@
+# gene name           KO     thrshld  score   E-value KO definition
+#-------------------- ------ ------- ------ --------- ---------------------
+  XDD75943.1          K07778  163.50    5.4      0.09 two-component system, NarL family, sensor histidine kinase DesK [EC:2.7.13.3]
+  XDD75943.1          K12056  126.53    4.6     0.096 conjugal transfer mating pair stabilization protein TraG
+  XDD75943.1          K04987  994.27    3.6     0.056 polycystin 1L1
+  XDD75943.1          K06382  265.70    3.2      0.22 stage II sporulation protein E [EC:3.1.3.16]
+  XDD75943.1          K20972  687.03    3.1      0.21 two-component system, sensor histidine kinase RetS
+  XDD75943.1          K14205  364.53    2.8      0.28 phosphatidylglycerol lysyltransferase [EC:2.3.2.3]
+  XDD75943.1          K27087   50.17    2.6      0.55 ESX secretion system protein EccD
+  XDD75943.1          K15011  193.63    2.6      0.52 two-component system, sensor histidine kinase RegB [EC:2.7.13.3]
+  XDD75943.1          K05802  534.13    2.6      0.47 potassium-dependent mechanosensitive channel
+  XDD75943.1          K02668  280.80    2.5      0.45 two-component system, NtrC family, sensor histidine kinase PilS [EC:2.7.13.3]
+  XDD75943.1          K01002  242.93    2.4      0.51 phosphoglycerol transferase [EC:2.7.8.20]
+  XDD75943.1          K00981   47.17    2.4      0.83 phosphatidate cytidylyltransferase [EC:2.7.7.41]
+  XDD75943.1          K11357  431.03    1.8      0.81 two-component system, cell cycle sensor histidine kinase DivJ [EC:2.7.13.3]
+  XDD75943.1          K01992   19.20    1.5       1.8 ABC-2 type transport system permease protein
+  XDD75943.1          K07037  234.17    0.4       1.8 cyclic-di-AMP phosphodiesterase PgpH [EC:3.1.4.-]
+  XDD75952.1          K22037   69.43   14.7   0.00014 innexin
+  XDD75975.1          K25475  127.83   12.4    0.0005 RIB43A-like with coiled-coils protein
+  XDD75975.1          K06006   47.77   10.9    0.0049 periplasmic protein CpxP/Spy
+  XDD75975.1          K07058   41.97   10.8    0.0025 membrane protein
+  XDD75975.1          K23675   51.03   10.7    0.0036 riboflavin transporter
+  XDD75975.1          K07803   78.70    8.0     0.025 zinc resistance-associated protein
+  XDD75995.1          K12308  337.53   19.2     5e-06 beta-galactosidase [EC:3.2.1.23]
+  XDD75995.1          K21000  153.57   17.9   1.5e-05 polysaccharide biosynthesis protein PslG
+  XDD76014.1          K19164   32.47   18.3   2.2e-05 antitoxin CcdA
+  XDD76084.1          K21975   31.23   21.7   2.4e-06 probable RcsB/C two-component-system connector
+  XDD76239.1          K12112  103.77   15.1   0.00011 evolved beta-galactosidase subunit beta
+  XDD76239.1          K25085       -   14.3   0.00042 prespore-specific protein A
+  XDD76242.1          K20485  623.37   14.3   0.00013 ATP-binding cassette, subfamily B, bacterial NisT/SpaT
+  XDD76242.1          K02042  101.77   11.5    0.0011 phosphonate transport system permease protein
+  XDD76387.1          K22733   49.37   12.1    0.0006 magnesium transporter
+  XDD76387.1          K04561  157.20   10.7    0.0011 nitric oxide reductase subunit B [EC:1.7.2.5]
+  XDD76387.1          K15771  379.97    4.9       0.1 arabinogalactan oligomer / maltooligosaccharide transport system permease protein
+  XDD76389.1          K16334  737.03   11.5   0.00086 CREB-regulated transcription coactivator 3
+  XDD76399.1          K12064   39.07   13.7   0.00067 conjugal transfer pilus assembly protein TraV
+  XDD76399.1          K06078   33.77   11.2    0.0044 murein lipoprotein
+  XDD76399.1          K06297  287.93   10.9    0.0013 spore germination protein KC
+  XDD76399.1          K09857   93.50    9.4    0.0084 intermembrane transport lipoprotein PqiC
+  XDD76399.1          K06345   83.80    9.1     0.012 spore cortex protein
+  XDD76399.1          K05775   84.10    9.1    0.0079 maltose operon periplasmic protein
+  XDD76400.1          K10954   77.97   15.4   0.00011 zona occludens toxin
+  XDD76400.1          K02496   76.70   13.7   0.00028 uroporphyrin-III C-methyltransferase [EC:2.1.1.107]
+  XDD76400.1          K03284  156.73   12.5   0.00049 magnesium transporter
+  XDD76400.1          K12280  110.03   12.1    0.0009 MSHA biogenesis protein MshJ
+  XDD76400.1          K02664   64.67   11.9    0.0014 type IV pilus assembly protein PilO
+  XDD76400.1          K02415   25.77   11.9    0.0018 flagellar protein FliL
+  XDD76400.1          K10383 1758.30    9.2    0.0014 envoplakin
+  XDD76402.1          K19577  440.07   16.9   2.6e-05 MFS transporter, DHA1 family, inner membrane transport protein
+  XDD76402.1          K16012  462.20   13.3   0.00025 ATP-binding cassette, subfamily C, bacterial CydC
+  XDD76402.1          K07778  163.50   13.1   0.00041 two-component system, NarL family, sensor histidine kinase DesK [EC:2.7.13.3]
+  XDD76402.1          K03311  215.37   10.6    0.0014 branched-chain amino acid:cation transporter, LIVCS family
+  XDD76406.1          K01821   34.33   14.5   0.00034 4-oxalocrotonate tautomerase [EC:5.3.2.6]
+  XDD76407.1          K25038  855.70    4.7       0.1 podocan-like protein 1
+  XDD76409.1          K28104  613.23   16.0   4.9e-05 mitochondrial magnesium exporter 1
+  XDD76409.1          K02109   73.63   14.4   0.00027 F-type H+-transporting ATPase subunit b
+  XDD76409.1          K02672   60.10   12.0    0.0012 type IV pilus assembly protein PilW
+  XDD76409.1          K06769  517.33   10.9   0.00078 intercellular adhesion molecule 5
+  XDD76409.1          K16351  948.37    5.8     0.045 netrin-G2 ligand
+  XDD76411.1          K00194  274.10   12.2   0.00062 acetyl-CoA decarbonylase/synthase, CODH/ACS complex subunit delta [EC:2.1.1.245]
+  XDD76414.1          K15234  249.40   14.6   0.00018 citryl-CoA lyase [EC:4.1.3.34]
+  XDD76418.1          K02959   30.17   13.8   0.00053 small subunit ribosomal protein S16
+  XDD76418.1          K03769  201.93    4.5      0.27 peptidyl-prolyl cis-trans isomerase C [EC:5.2.1.8]
+  XDD76419.1          K13583   37.87   17.6   4.1e-05 GcrA cell cycle regulator
+  XDD76419.1          K22206  208.93   15.5   9.2e-05 XRE family transcriptional regulator, thiamine biosynthesis regulator
+  XDD76419.1          K11686  108.67   15.5   0.00013 chromosome-anchoring protein RacA
+  XDD76419.1          K22300   74.40   15.4   0.00017 HTH-type transcriptional regulator, cell division transcriptional repressor
+  XDD76419.1          K07726   43.97   15.0   0.00021 putative transcriptional regulator
+  XDD76419.1          K07721   67.57   14.6   0.00022 ArsR family transcriptional regulator
+  XDD76419.1          K01994   91.77   14.4   0.00032 LuxR family transcriptional regulator, transcriptional regulator of spore coat protein
+  XDD76419.1          K07483   43.87   13.9    0.0006 transposase
+  XDD76419.1          K09787   54.10   13.8   0.00054 uncharacterized protein
+  XDD76419.1          K07724   32.20   13.6   0.00058 Ner family transcriptional regulator
+  XDD76419.1          K22302   38.23   13.4     0.001 transcriptional repressor of cell division inhibition gene dicB
+  XDD76419.1          K07108   81.37   12.8    0.0011 uncharacterized protein
+  XDD76419.1          K07729   57.70   12.6    0.0012 putative transcriptional regulator
+  XDD76419.1          K23514  138.07   11.5    0.0019 RNA polymerase sigma-19 factor, ECF subfamily
+  XDD76419.1          K02405  183.87   11.4     0.002 RNA polymerase sigma factor FliA
+  XDD76419.1          K23348  103.83   11.3     0.002 HTH-type transcriptional regulator, dimethyl sulfoxide reductase transcription regulator
+  XDD76423.1          K12662  244.23   10.3    0.0022 U4/U6 small nuclear ribonucleoprotein PRP4
+  XDD76426.1          K02345   33.90   33.2   5.6e-10 DNA polymerase III subunit theta [EC:2.7.7.7]
+  XDD76433.1          K16475  174.70   12.9   0.00021 leucine-rich repeat and coiled-coil domain-containing protein 1
+  XDD76595.1          K18789  961.43   12.7   0.00042 xylogalacturonan beta-1,3-xylosyltransferase [EC:2.4.2.41]
+  XDD76787.1          K11923   92.53    7.6     0.034 MerR family transcriptional regulator, copper efflux regulator
+  XDD76787.1          K26452  269.53    1.5       2.1 Alphabaculovirus E3 ubiquitin-protein ligase IE2 [EC:2.3.2.27]
+  XDD77005.1          K26939  364.60   12.4   0.00047 MATE family, multidrug efflux pump
+  XDD77005.1          K23887  541.20   12.3   0.00036 uric acid-xanthine permease
+  XDD77013.1          K27859       -   12.3   0.00053 rhazimal synthase [EC:1.14.14.187]
+  XDD77017.1          K20553 1293.77   14.4   8.7e-05 5'-3' exoribonuclease 4 [EC:3.1.13.-]
+  XDD77017.1          K20146       -   11.0     0.002 nitrilotriacetate monooxygenase reductase component [EC:1.5.1.42]
+  XDD77030.1          K09476  508.50   15.5   0.00011 outer membrane pore protein F
+  XDD77030.1          K11708  308.40   13.1   0.00046 manganese/zinc/iron transport system permease protein
+  XDD77030.1          K19303  203.30   12.7   0.00065 murein DD-endopeptidase [EC:3.4.-.-]
+  XDD77030.1          K02107   45.03   11.0    0.0036 V/A-type H+/Na+-transporting ATPase subunit G/H
+  XDD77030.1          K03310  266.03    7.2     0.018 alanine or glycine:cation symporter, AGCS family
+  XDD77030.1          K08179  812.50    7.1     0.022 MFS transporter, MCT family, solute carrier family 16 (monocarboxylic acid transporters), member 1
+  XDD77030.1          K04838 3319.60    5.8     0.016 voltage-gated sodium channel type V alpha
+  XDD77030.1          K20265  184.47    5.2     0.077 glutamate:GABA antiporter
+  XDD77030.1          K04837 3004.60    5.0     0.025 voltage-gated sodium channel type IV alpha
+  XDD77030.1          K16251 1803.27    4.3     0.052 DNA-directed RNA polymerase V subunit 1 [EC:2.7.7.6]
+  XDD77217.1          K06437  251.67   11.6    0.0014 sigma-E controlled sporulation protein
+  XDD77222.1          K02411   70.83   13.9   0.00046 flagellar assembly protein FliH
+  XDD77222.1          K05791  188.53   13.1   0.00048 tellurium resistance protein TerZ
+  XDD77222.1          K08930   48.33   12.2    0.0022 light-harvesting protein B-800-850 alpha chain
+  XDD77222.1          K17762  100.70    9.5    0.0084 rsbT antagonist protein RsbS
+  XDD77222.1          K13173   47.93    8.9     0.009 arginine and glutamate-rich protein 1
+  XDD77222.1          K02109   73.63    6.3     0.081 F-type H+-transporting ATPase subunit b
+  XDD77222.1          K07192   68.67    5.5     0.067 flotillin
+  XDD77222.1          K18546  356.77    1.1         2 streptogrisin C [EC:3.4.21.-]
+  XDD77228.1          K11007  127.60   13.4    0.0009 shiga toxin subunit B
+  XDD77233.1          K14503  176.57   15.4   8.2e-05 brassinosteroid resistant 1/2
+  XDD77233.1          K02369  325.37   12.2   0.00076 alpha-1,4-N-acetylglucosaminyltransferase EXTL2 [EC:2.4.1.223]
+  XDD77243.1          K04146  550.73   11.8    0.0012 dopamine receptor D3
+  XDD77243.1          K17551  185.97    8.4    0.0072 neurabin
+  XDD77243.1          K15182   82.23    5.4      0.11 negative elongation factor E
+  XDD77244.1          K00787  147.70   15.7   3.8e-05 farnesyl diphosphate synthase [EC:2.5.1.1 2.5.1.10]
+  XDD77244.1          K23711  550.03   13.4   0.00036 SH3 and cysteine-rich domain-containing protein
+  XDD77244.1          K22613  447.97   12.4   0.00088 RSV chemokine CX3C homolog
+  XDD77246.1          K12596  854.77   11.4     0.001 poly(A) RNA polymerase
+  XDD77334.1          K26148  438.33   18.0   1.2e-05 c-di-GMP phosphodiesterase [EC:3.1.4.52]
+  XDD77334.1          K22785       -   15.0    0.0002 HCMV membrane glycoprotein US6
+  XDD77334.1          K11623  276.27   13.8   0.00024 two-component system, NarL family, sensor histidine kinase YdfH [EC:2.7.13.3]
+  XDD77334.1          K12289  104.97   13.3   0.00056 pilus assembly protein HofN
+  XDD77334.1          K02196   25.70   12.9    0.0012 heme exporter protein D
+  XDD77334.1          K05020  680.47   11.8   0.00054 glycine betaine transporter
+  XDD77334.1          K13518  257.83   11.4    0.0012 membrane-bound ghrelin O-acyltransferase [EC:2.3.1.-]
+  XDD77334.1          K04135  522.73   10.9    0.0017 adrenergic receptor alpha-1A
+  XDD77334.1          K08223  151.50    9.9    0.0028 MFS transporter, FSR family, fosmidomycin resistance protein
+  XDD77334.1          K03451  674.10    9.2    0.0037 betaine/carnitine transporter, BCCT family
+  XDD77396.1          K07060   86.23   14.0   0.00029 endoribonuclease Nob1 [EC:3.1.-.-]
+  XDD77396.1          K04651   32.77   13.8   0.00041 hydrogenase nickel incorporation protein HypA/HybF
+  XDD77396.1          K07068  122.57   13.1   0.00075 scaffold protein (connect acetoacetyl-CoA thiolase and HMG-CoA synthase)
+  XDD77396.1          K19789  330.27    9.3    0.0046 DNA repair protein RadD
+  XDD77398.1          K11904   66.87   37.0   1.4e-11 type VI secretion system secreted protein VgrG
+  XDD77399.1          K03043  590.53   13.5   0.00013 DNA-directed RNA polymerase subunit beta [EC:2.7.7.6]
+  XDD77400.1          K11553   49.83   14.0   0.00055 DASH complex subunit DAD1
+  XDD77400.1          K23039  182.03   11.3    0.0018 nuclear polyadenylated RNA-binding protein NAB2
+  XDD77407.1          K18481   42.23   13.6   0.00058 Mce-associated membrane protein
+  XDD77407.1          K03970   29.03   12.2    0.0015 phage shock protein B
+  XDD77407.1          K15797  999.07   10.9    0.0016 (S)-beta-macrocarpene synthase [EC:5.5.1.17]
+  XDD77424.1          K19570       -   14.1   0.00025 8-demethyl-8-(2,3,4-trimethoxy-alpha-L-rhamnosyl)tetracenomycin-C O-methyltransferase [EC:2.1.1.-]
+  XDD77424.1          K07723   39.10   13.4   0.00059 CopG family transcriptional regulator / antitoxin EndoAI
+  XDD77745.1          K06190   48.93   20.2   3.8e-06 intracellular septation protein
+  XDD77745.1          K05310  475.90    9.3    0.0033 ethanolamine phosphate transferase 2 subunit G [EC:2.7.-.-]
+  XDD77745.1          K00127   83.80    8.4     0.016 formate dehydrogenase subunit gamma
+  XDD77745.1          K05802  534.13    8.2    0.0096 potassium-dependent mechanosensitive channel
+  XDD77745.1          K18967  240.67    7.9     0.015 diguanylate cyclase [EC:2.7.7.65]
+  XDD77745.1          K07297  161.40    5.8     0.064 adiponectin receptor
+  XDD77745.1          K21019  263.80    5.6     0.099 diguanylate cyclase [EC:2.7.7.65]
+  XDD77745.1          K16906  118.90    5.4      0.13 fluoroquinolone transport system permease protein
+  XDD77745.1          K20971  415.20    5.1      0.07 two-component system, sensor histidine kinase LadS
+  XDD77745.1          K21306  299.70    3.3      0.22 dolichyl-phosphooligosaccharide-protein glycotransferase [EC:2.4.99.21]
+  XDD77745.1          K11357  431.03    3.2      0.31 two-component system, cell cycle sensor histidine kinase DivJ [EC:2.7.13.3]
+  XDD77745.1          K03980  212.03    1.7      0.67 putative peptidoglycan lipid II flippase
+  XDD77745.1          K07778  163.50    1.3       1.6 two-component system, NarL family, sensor histidine kinase DesK [EC:2.7.13.3]
+  XDD77745.1          K07052   32.47    1.2         2 CAAX protease family protein
+  XDD78050.1          K08992   33.67   17.8   3.1e-05 lipopolysaccharide assembly protein A
+  XDD78050.1          K17247   83.53   14.7   0.00017 methionine sulfoxide reductase heme-binding subunit
+  XDD78050.1          K02003  290.77   14.3   0.00019 putative ABC transport system ATP-binding protein
+  XDD78050.1          K20555   49.97   13.0    0.0013 type IV secretion system protein TrbK
+  XDD78050.1          K03890  177.13   11.4    0.0015 quinol---cytochrome c reductase iron-sulfur subunit [EC:7.1.1.8]
+  XDD78050.1          K10440  320.40   10.1    0.0025 ribose transport system permease protein
+  XDD78050.1          K26735  488.40    9.6    0.0035 K+:H+ antiporter
+  XDD78050.1          K27588  229.40    7.9     0.009 inactive rhomboid protein
+  XDD78062.1          K01080  215.27   12.0    0.0011 phosphatidate phosphatase [EC:3.1.3.4]
+  XDD78062.1          K24093  232.00   11.9     0.001 peptidoglycan recognition protein LD
+  XDD78062.1          K09636  455.23   10.1    0.0027 transmembrane protease serine 5 [EC:3.4.21.-]
+  XDD78079.1          K05636 2434.63   13.2   0.00013 laminin, beta 1
+  XDD78079.1          K03174  623.87   11.8   0.00093 TNF receptor-associated factor 3
+  XDD78079.1          K06243 2745.37    7.9    0.0042 laminin, beta 2
+  XDD78079.1          K22803  367.47    7.5      0.01 structural maintenance of chromosomes protein 5
+  XDD78079.1          K11974  335.67    7.5    0.0091 E3 ubiquitin-protein ligase RNF31 [EC:2.3.2.31]
+  XDD78079.1          K05635 1727.67    4.9     0.038 laminin, gamma 1
+  XDD78079.1          K05637 1362.93    3.9     0.047 laminin, alpha 1/2
+  XDD78080.1          K18190  245.50   13.1   0.00028 FAST kinase domain-containing protein 2
+  XDD78165.1          K13078       -   11.3    0.0012 chalcononaringenin 2'-O-glucosyltransferase [EC:2.4.1.-]
+  XDD78284.1          K23677  163.57   10.5    0.0018 MFS transporter, Spinster family, sphingosine-1-phosphate transporter
+  XDD78296.1          K12067   63.57   12.3     0.001 conjugal transfer pilus assembly protein TraE
+  XDD78478.1          K03570   52.90   12.1   0.00092 rod shape-determining protein MreC
+  XDD78478.1          K02004   50.43   10.9    0.0013 putative ABC transport system permease protein
+  XDD78478.1          K22870 1005.97   10.8   0.00077 zinc finger protein 423
+  XDD78478.1          K01992   19.20   10.7    0.0028 ABC-2 type transport system permease protein
+  XDD78478.1          K11357  431.03    6.9     0.023 two-component system, cell cycle sensor histidine kinase DivJ [EC:2.7.13.3]
+  XDD78478.1          K21019  263.80    6.0     0.076 diguanylate cyclase [EC:2.7.7.65]
+  XDD78478.1          K07706  120.03    5.6     0.074 two-component system, LytTR family, sensor histidine kinase AgrC [EC:2.7.13.3]
+  XDD78478.1          K05569  126.77    0.9       3.3 multicomponent Na+:H+ antiporter subunit E
+  XDD78478.1          K16919   69.07   -0.2       5.7 acetoin utilization transport system permease protein
+  XDD78481.1          K22719  165.50   25.3   6.9e-08 murein hydrolase activator
+  XDD78481.1          K20358  109.77   18.3   5.9e-06 golgin subfamily A member 2
+  XDD78481.1          K03174  623.87   17.5   1.7e-05 TNF receptor-associated factor 3
+  XDD78481.1          K22804  357.67   17.1   1.1e-05 structural maintenance of chromosomes protein 6
+  XDD78481.1          K12478  208.57   17.0   8.5e-06 early endosome antigen 1
+  XDD78481.1          K19171  161.73   16.7   2.5e-05 DNA sulfur modification protein DndD
+  XDD78481.1          K02022  237.63   16.0     4e-05 HlyD family secretion protein
+  XDD78481.1          K16731  101.30   14.6   8.4e-05 golgin subfamily A member 1
+  XDD78481.1          K13590  242.33   14.6   0.00018 diguanylate cyclase [EC:2.7.7.65]
+  XDD78481.1          K05802  534.13   14.5   0.00011 potassium-dependent mechanosensitive channel
+  XDD78481.1          K21954  434.93   14.3   6.7e-05 FYVE and coiled-coil domain-containing protein 1
+  XDD78481.1          K25816  851.20   13.4   0.00016 cell cycle and apoptosis regulator protein 2
+  XDD78481.1          K16770  406.97   13.4   8.7e-05 centriolin
+  XDD78481.1          K10866  251.50   13.4     7e-05 DNA repair protein RAD50 [EC:3.6.-.-]
+  XDD78481.1          K26608  222.63   12.9   0.00046 transmembrane protein 120
+  XDD78481.1          K12575  140.90   12.6   0.00046 kinetochore protein SLK19
+  XDD78481.1          K12472  286.47   12.4   0.00042 epidermal growth factor receptor substrate 15
+  XDD78481.1          K07164   70.07   12.3   0.00089 uncharacterized protein
+  XDD78481.1          K05143  278.00   12.3    0.0009 tumor necrosis factor receptor superfamily member 6B
+  XDD78481.1          K19347  309.53   12.2   0.00067 SUN domain-containing protein 1/2
+  XDD78481.1          K10398  591.40   12.2   0.00042 kinesin family member 11
+  XDD78481.1          K25828  573.90   11.8   0.00068 calcium-binding and coiled-coil domain-containing protein 1
+  XDD78481.1          K20783  170.53   11.8   0.00082 arabinosyltransferase [EC:2.4.2.-]
+  XDD78481.1          K09291  133.73   11.7   0.00025 nucleoprotein TPR
+  XDD78481.1          K06080   67.77   11.7    0.0026 RcsF protein
+  XDD78481.1          K10405  679.63   11.4   0.00078 kinesin family member C1 (minus-end-directed kinesin ATPase) [EC:5.6.1.4]
+  XDD78481.1          K19477  989.60   11.3   0.00083 cGMP-dependent protein kinase 2 [EC:2.7.11.12]
+  XDD78481.1          K07243   47.07   11.3     0.001 high-affinity iron transporter
+  XDD78481.1          K18342  156.37   11.2    0.0014 OTU domain-containing protein 6 [EC:3.4.19.12]
+  XDD78481.1          K28121  322.63   11.1    0.0014 interferon-induced 35 kDa protein
+  XDD78481.1          K06267   97.03   10.9    0.0012 hyaluronan-mediated motility receptor
+  XDD78481.1          K14000  276.23   10.6    0.0014 ribosome-binding protein 1
+  XDD78481.1          K12542  396.13   10.6    0.0019 membrane fusion protein, adhesin transport system
+  XDD78481.1          K06636  616.57   10.6   0.00082 structural maintenance of chromosome 1
+  XDD78481.1          K24719  683.93   10.5    0.0018 smc-like protein Sph1
+  XDD78481.1          K11547   72.70   10.5    0.0014 kinetochore protein NDC80
+  XDD78481.1          K10352 2120.27   10.4   0.00072 myosin heavy chain 9/10/11/14
+  XDD78481.1          K06515  812.33   10.3    0.0017 solute carrier family 44 (choline transporter-like protein), member 1
+  XDD78481.1          K19846  332.63   10.2    0.0018 protein SPA2
+  XDD78481.1          K05636 2434.63   10.2     0.001 laminin, beta 1
+  XDD78481.1          K04514 1966.83   10.2    0.0013 Rho-associated protein kinase 1 [EC:2.7.11.39]
+  XDD78481.1          K03529  567.57   10.2    0.0014 chromosome segregation protein
+  XDD78481.1          K20283  990.83    9.9   0.00098 golgin subfamily A member 4
+  XDD78481.1          K03175  403.67    9.9    0.0037 TNF receptor-associated factor 6 [EC:2.3.2.27]
+  XDD78481.1          K11548   74.10    9.7    0.0034 kinetochore protein Nuf2
+  XDD78481.1          K04512  700.53    9.6    0.0018 dishevelled associated activator of morphogenesis
+  XDD78481.1          K10421  924.40    9.5    0.0021 CAP-Gly domain-containing linker protein 1
+  XDD78481.1          K27519  667.63    9.4    0.0047 Kyanoviridae SbcC-like subunit of palindrome specific endonuclease
+  XDD78481.1          K11003  360.70    9.4    0.0047 membrane fusion protein, hemolysin D
+  XDD78481.1          K06675  718.63    9.4    0.0016 structural maintenance of chromosome 4
+  XDD78481.1          K26787  132.00    9.3    0.0098 MARVEL domain-containing protein 1
+  XDD78481.1          K24353  134.53    9.3    0.0049 UBX domain-containing protein 11
+  XDD78481.1          K08175  319.67    9.3    0.0038 MFS transporter, FHS family, solute carrier family 60 (Na+ dependent glucose transporter), member 2
+  XDD78481.1          K22803  367.47    9.1    0.0032 structural maintenance of chromosomes protein 5
+  XDD78481.1          K05740 1585.23    9.1    0.0028 diaphanous 1
+  XDD78481.1          K05637 1362.93    9.1    0.0013 laminin, alpha 1/2
+  XDD78481.1          K05635 1727.67    9.1    0.0021 laminin, gamma 1
+  XDD78481.1          K12641  799.50    8.7    0.0068 lamin A/C
+  XDD78481.1          K04980 1572.53    8.4    0.0042 transient receptor potential cation channel subfamily M member 5
+  XDD78481.1          K20361  268.20    8.2     0.005 intracellular protein transport protein USO1
+  XDD78481.1          K06674  572.30    8.2    0.0043 structural maintenance of chromosome 2
+  XDD78481.1          K22051 1080.50    8.1    0.0064 miniconductance mechanosensitive channel
+  XDD78481.1          K15843  732.63    8.1     0.011 outer membrane protein HopC/AlpA
+  XDD78481.1          K10406  609.73    8.1    0.0091 kinesin family member C2/C3
+  XDD78481.1          K17890  588.30    8.0     0.011 autophagy-related protein 16-1
+  XDD78481.1          K16308  725.77    8.0    0.0027 citron Rho-interacting kinase [EC:2.7.11.35]
+  XDD78481.1          K05533  576.33    7.9     0.013 mannan polymerase II complex ANP1 subunit [EC:2.4.1.-]
+  XDD78481.1          K03202   26.73    7.9     0.078 type IV secretion system protein VirB7
+  XDD78481.1          K16307 1056.50    7.5    0.0061 serine/threonine-protein kinase MRCK [EC:2.7.11.1]
+  XDD78481.1          K06240 1569.63    7.5    0.0033 laminin, alpha 3/5
+  XDD78481.1          K26003   57.07    7.3     0.062 Mastadenovirus hexon-interlacing protein
+  XDD78481.1          K16554  472.80    7.3     0.013 polysaccharide biosynthesis transport protein [EC:2.7.10.3]
+  XDD78481.1          K14342  505.77    7.3     0.022 solute carrier family 10 (sodium/bile acid cotransporter), member 2
+  XDD78481.1          K12205   51.80    7.2     0.042 defect in organelle trafficking protein DotD
+  XDD78481.1          K05323  274.27    7.2     0.018 potassium channel subfamily K, invertebrate
+  XDD78481.1          K03543  286.70    7.1     0.026 membrane fusion protein, multidrug efflux system
+  XDD78481.1          K06679   73.13    7.0     0.017 mitotic spindle assembly checkpoint protein MAD1
+  XDD78481.1          K06400  203.20    7.0      0.03 site-specific DNA recombinase
+  XDD78481.1          K05534  457.50    6.8     0.031 mannan polymerase II complex HOC1 subunit [EC:2.4.1.-]
+  XDD78481.1          K22257  169.63    6.6     0.029 mitochondria-eating protein
+  XDD78481.1          K06408  474.67    6.5     0.034 stage V sporulation protein AF
+  XDD78481.1          K04559 1322.83    6.5      0.02 huntingtin interacting protein 1
+  XDD78481.1          K18585  392.07    6.4     0.023 intermediate filament protein if
+  XDD78481.1          K12211   95.87    6.2      0.11 intracellular multiplication protein IcmG
+  XDD78481.1          K26675   74.40    6.1     0.033 fibrous sheath-interacting protein 2
+  XDD78481.1          K08183  449.40    6.1     0.037 MFS transporter, MCT family, solute carrier family 16 (monocarboxylic acid transporters), member 6
+  XDD78481.1          K07803   78.70    6.1     0.095 zinc resistance-associated protein
+  XDD78481.1          K20345  275.13    5.9     0.059 membrane fusion protein, peptide pheromone/bacteriocin exporter
+  XDD78481.1          K08334   58.10    5.9     0.061 beclin
+  XDD78481.1          K23704  494.33    5.8     0.028 transport and golgi organization protein 1
+  XDD78481.1          K24279  294.13    5.7     0.053 ergosteryl-3beta-O-L-aspartate hydrolase [EC:3.1.1.121]
+  XDD78481.1          K02376  963.07    5.7     0.046 frizzled 6
+  XDD78481.1          K11558  122.30    5.6     0.095 kinetochore protein Spc25, fungi type
+  XDD78481.1          K06301   87.53    5.5      0.14 spore germination protein PC
+  XDD78481.1          K20045  331.17    5.3     0.028 intersectin
+  XDD78481.1          K13867  971.00    5.3     0.064 solute carrier family 7 (L-type amino acid transporter), member 7
+  XDD78481.1          K02761   77.80    5.3     0.074 cellobiose PTS system EIIC component
+  XDD78481.1          K12537  386.23    5.2     0.071 membrane fusion protein, type I secretion system
+  XDD78481.1          K15010   55.00    4.9      0.14 homer
+  XDD78481.1          K06245 2322.80    4.9      0.03 laminin, beta 4
+  XDD78481.1          K05742  990.83    4.8     0.084 solute carrier family 9 (sodium/hydrogen exchanger), member 1
+  XDD78481.1          K03455  678.13    4.8     0.075 K+:H+ antiporter
+  XDD78481.1          K06669  737.70    4.7     0.039 structural maintenance of chromosome 3 (chondroitin sulfate proteoglycan 6)
+  XDD78481.1          K12666  113.07    4.6      0.12 dolichyl-diphosphooligosaccharide---protein glycosyltransferase subunit 1 (ribophorin I)
+  XDD78481.1          K10632  128.57    4.4      0.13 BRCA1-associated protein [EC:2.3.2.27]
+  XDD78481.1          K20908 1137.03    4.3      0.12 guanylate-binding protein 6
+  XDD78481.1          K16322  599.80    4.2      0.17 low-affinity inorganic phosphate transporter
+  XDD78481.1          K17199  263.63    4.1      0.13 Ras and EF-hand domain-containing protein
+  XDD78481.1          K05214 1560.77    4.0       0.1 glutamate receptor ionotropic, NMDA 3B
+  XDD78481.1          K03891  484.80    4.0      0.16 quinol---cytochrome-c reductase cytochrome b subunit [EC:7.1.1.8]
+  XDD78481.1          K17889   87.73    3.9      0.19 beclin 1-associated autophagy-related key regulator
+  XDD78481.1          K16468  209.63    3.7      0.22 centrobin
+  XDD78481.1          K08179  812.50    3.5      0.26 MFS transporter, MCT family, solute carrier family 16 (monocarboxylic acid transporters), member 1
+  XDD78481.1          K01993  302.70    3.4      0.27 HlyD family secretion protein
+  XDD78481.1          K13408  238.93    2.8      0.41 membrane fusion protein
+  XDD78481.1          K04837 3004.60    2.6      0.14 voltage-gated sodium channel type IV alpha
+  XDD78481.1          K17788   88.47    2.5       1.1 MICOS complex subunit MIC19
+  XDD78481.1          K16630  678.23    2.5      0.16 collagen type XXII alpha
+  XDD78481.1          K10063  438.30    2.5       0.9 asialoglycoprotein receptor 1
+  XDD78481.1          K06504  133.37    2.5      0.82 CD72 antigen
+  XDD78481.1          K15547  278.47    2.3      0.71 multidrug resistance protein MdtO
+  XDD78481.1          K06078   33.77    2.3       2.5 murein lipoprotein
+  XDD78481.1          K14428  423.83    2.2      0.51 solute carrier family 12 (potassium/chloride transporters), member 8
+  XDD78481.1          K02779  717.93    1.6      0.79 glucose PTS system EIICB or EIICBA component [EC:2.7.1.199]
+  XDD78481.1          K14318  215.17    1.3      0.85 nuclear pore complex protein Nup88
+  XDD78481.1          K23703  568.23    1.0      0.75 melanoma inhibitory activity protein 2
+  XDD78481.1          K06695   47.33    0.3       3.2 26S proteasome regulatory subunit, ATPase 3, interacting protein
+  XDD78482.1          K06675  718.63   26.8   9.1e-09 structural maintenance of chromosome 4
+  XDD78482.1          K07164   70.07   23.6   3.2e-07 uncharacterized protein
+  XDD78482.1          K27443  450.80   22.0     6e-07 Herelleviridae exonuclease
+  XDD78482.1          K22719  165.50   21.7   8.7e-07 murein hydrolase activator
+  XDD78482.1          K10421  924.40   21.5     5e-07 CAP-Gly domain-containing linker protein 1
+  XDD78482.1          K22804  357.67   21.0   7.3e-07 structural maintenance of chromosomes protein 6
+  XDD78482.1          K11003  360.70   20.8   1.7e-06 membrane fusion protein, hemolysin D
+  XDD78482.1          K10866  251.50   20.7   4.2e-07 DNA repair protein RAD50 [EC:3.6.-.-]
+  XDD78482.1          K06674  572.30   20.6   7.5e-07 structural maintenance of chromosome 2
+  XDD78482.1          K10405  679.63   20.5   1.3e-06 kinesin family member C1 (minus-end-directed kinesin ATPase) [EC:5.6.1.4]
+  XDD78482.1          K12478  208.57   19.8   1.2e-06 early endosome antigen 1
+  XDD78482.1          K20286  119.33   19.6   2.8e-06 TATA element modulatory factor
+  XDD78482.1          K10696   85.93   19.2   3.4e-06 E3 ubiquitin-protein ligase BRE1 [EC:2.3.2.27]
+  XDD78482.1          K21954  434.93   18.2   4.5e-06 FYVE and coiled-coil domain-containing protein 1
+  XDD78482.1          K23704  494.33   17.1   1.1e-05 transport and golgi organization protein 1
+  XDD78482.1          K27423  710.03   17.0   2.1e-05 Demerecviridae probable exonuclease subunit 2 [EC:3.1.11.-]
+  XDD78482.1          K25813 1711.60   16.8   1.3e-05 coiled-coil domain-containing protein 88B
+  XDD78482.1          K03529  567.57   16.8   1.4e-05 chromosome segregation protein
+  XDD78482.1          K27963  214.43   16.7   2.3e-05 sarcolemmal membrane-associated protein
+  XDD78482.1          K27192  245.40   16.5   4.7e-05 tuftelin
+  XDD78482.1          K24729  264.90   15.7   2.8e-05 cilia- and flagella-associated protein 57
+  XDD78482.1          K19171  161.73   15.7   5.2e-05 DNA sulfur modification protein DndD
+  XDD78482.1          K13590  242.33   15.7   8.2e-05 diguanylate cyclase [EC:2.7.7.65]
+  XDD78482.1          K24246  371.93   15.6   3.7e-05 emilin
+  XDD78482.1          K12480  205.57   15.6     4e-05 Rab GTPase-binding effector protein 1
+  XDD78482.1          K06679   73.13   15.5   4.7e-05 mitotic spindle assembly checkpoint protein MAD1
+  XDD78482.1          K18585  392.07   15.2     5e-05 intermediate filament protein if
+  XDD78482.1          K09291  133.73   14.9   2.5e-05 nucleoprotein TPR
+  XDD78482.1          K22803  367.47   14.8   6.1e-05 structural maintenance of chromosomes protein 5
+  XDD78482.1          K11499  360.77   14.7     3e-05 centromere protein F
+  XDD78482.1          K12472  286.47   14.6   8.9e-05 epidermal growth factor receptor substrate 15
+  XDD78482.1          K16469 1013.17   14.5   3.5e-05 rootletin
+  XDD78482.1          K03174  623.87   14.4   0.00015 TNF receptor-associated factor 3
+  XDD78482.1          K27519  667.63   14.2   0.00017 Kyanoviridae SbcC-like subunit of palindrome specific endonuclease
+  XDD78482.1          K11558  122.30   14.2   0.00023 kinetochore protein Spc25, fungi type
+  XDD78482.1          K16461  685.57   14.1   6.5e-05 centrosomal protein CEP135
+  XDD78482.1          K25392 1865.23   14.0   7.7e-05 girdin
+  XDD78482.1          K10352 2120.27   13.9   6.4e-05 myosin heavy chain 9/10/11/14
+  XDD78482.1          K28876  229.03   13.7   0.00018 macoilin
+  XDD78482.1          K09150  148.23   13.7   0.00019 uncharacterized protein
+  XDD78482.1          K22051 1080.50   13.6   0.00015 miniconductance mechanosensitive channel
+  XDD78482.1          K23729  263.30   13.4   0.00016 coiled-coil domain-containing protein 39
+  XDD78482.1          K05636 2434.63   13.4   0.00012 laminin, beta 1
+  XDD78482.1          K28121  322.63   13.3   0.00031 interferon-induced 35 kDa protein
+  XDD78482.1          K13593  157.00   13.3   0.00034 cyclic-di-GMP phosphodiesterase, flagellum assembly factor TipF
+  XDD78482.1          K12537  386.23   13.1    0.0003 membrane fusion protein, type I secretion system
+  XDD78482.1          K26605   53.93   13.0   0.00048 branched chain amino acid efflux pump
+  XDD78482.1          K13543  436.23   13.0   0.00035 uroporphyrinogen III methyltransferase / synthase [EC:2.1.1.107 4.2.1.75]
+  XDD78482.1          K09849  632.63   13.0   0.00041 TNF receptor-associated factor 5
+  XDD78482.1          K16770  406.97   12.9   0.00012 centriolin
+  XDD78482.1          K16308  725.77   12.5   0.00011 citron Rho-interacting kinase [EC:2.7.11.35]
+  XDD78482.1          K20998  375.33   12.4   0.00055 polysaccharide biosynthesis protein PslE
+  XDD78482.1          K16459   96.93   12.2   0.00041 centrosomal protein CEP120
+  XDD78482.1          K12031  441.03   12.2   0.00062 tripartite motif-containing protein 65
+  XDD78482.1          K24719  683.93   11.7   0.00073 smc-like protein Sph1
+  XDD78482.1          K16731  101.30   11.7   0.00063 golgin subfamily A member 1
+  XDD78482.1          K25590  295.17   11.5   0.00083 protein tyrosine kinase modulator
+  XDD78482.1          K25554  277.50   11.3   0.00063 cilia- and flagella-associated protein 58
+  XDD78482.1          K19533  204.40   11.3   0.00058 synaptonemal complex protein 1
+  XDD78482.1          K13343   62.43   11.3    0.0011 peroxin-14
+  XDD78482.1          K11923   92.53   11.3    0.0026 MerR family transcriptional regulator, copper efflux regulator
+  XDD78482.1          K06669  737.70   11.1   0.00044 structural maintenance of chromosome 3 (chondroitin sulfate proteoglycan 6)
+  XDD78482.1          K06240 1569.63   11.0    0.0003 laminin, alpha 3/5
+  XDD78482.1          K04944  966.47   11.0    0.0013 potassium intermediate/small conductance calcium-activated channel subfamily N member 3
+  XDD78482.1          K11548   74.10   10.9    0.0015 kinetochore protein Nuf2
+  XDD78482.1          K13408  238.93   10.8    0.0015 membrane fusion protein
+  XDD78482.1          K11547   72.70   10.8     0.001 kinetochore protein NDC80
+  XDD78482.1          K15269  142.20   10.7     0.002 probable blue pigment (indigoidine) exporter
+  XDD78482.1          K06636  616.57   10.6   0.00079 structural maintenance of chromosome 1
+  XDD78482.1          K08334   58.10   10.5    0.0024 beclin
+  XDD78482.1          K16808  414.80   10.3    0.0007 nuclear mitotic apparatus protein 1
+  XDD78482.1          K27712  341.13   10.1    0.0012 coiled-coil domain-containing protein 146
+  XDD78482.1          K12641  799.50    9.9    0.0028 lamin A/C
+  XDD78482.1          K03324  174.13    9.9     0.003 phosphate:Na+ symporter
+  XDD78482.1          K02663   71.53    9.8    0.0062 type IV pilus assembly protein PilN
+  XDD78482.1          K05740 1585.23    9.6    0.0019 diaphanous 1
+  XDD78482.1          K12482  774.50    9.3    0.0033 RUN and FYVE domain-containing protein 1/2
+  XDD78482.1          K10107  216.00    9.3    0.0048 capsular polysaccharide transport system permease protein
+  XDD78482.1          K16552  395.53    9.1    0.0072 polysaccharide biosynthesis/export protein ExoF
+  XDD78482.1          K19942   59.40    8.9    0.0064 dynein regulatory complex subunit 4
+  XDD78482.1          K06267   97.03    8.7    0.0053 hyaluronan-mediated motility receptor
+  XDD78482.1          K05635 1727.67    8.7    0.0026 laminin, gamma 1
+  XDD78482.1          K05637 1362.93    8.2    0.0024 laminin, alpha 1/2
+  XDD78482.1          K10060  304.87    7.4     0.018 C-type lectin domain family 4 member F
+  XDD78482.1          K04062   42.30    7.4     0.048 osmotically inducible lipoprotein OsmB
+  XDD78482.1          K02649  142.13    7.4     0.017 phosphoinositide-3-kinase regulatory subunit alpha/beta/delta
+  XDD78482.1          K11985   95.20    6.9     0.038 TRAF-interacting protein [EC:2.3.2.27]
+  XDD78482.1          K06243 2745.37    6.8    0.0093 laminin, beta 2
+  XDD78482.1          K06077   40.43    6.8     0.076 outer membrane lipoprotein SlyB
+  XDD78482.1          K19719 1739.60    6.3     0.007 collagen type II alpha
+  XDD78482.1          K14307   87.50    5.8     0.086 nucleoporin p58/p45
+  XDD78482.1          K06245 2322.80    3.3     0.095 laminin, beta 4
+  XDD78482.1          K07184   73.77    1.4       2.2 SH3 domain protein
+  XDD78487.1          K02451   53.10   18.6   1.7e-05 general secretion pathway protein B
+  XDD78487.1          K08086  135.23   18.1   1.5e-05 pilus assembly protein FimV
+  XDD78487.1          K03220   86.03   17.9   1.8e-05 type III secretion protein D
+  XDD78487.1          K15539   51.93   17.8   2.2e-05 cytoskeleton protein RodZ
+  XDD78487.1          K02415   25.77   16.8   5.7e-05 flagellar protein FliL
+  XDD78487.1          K22893  489.93   16.4   5.5e-05 serine/threonine kinase PknH [EC:2.7.11.1]
+  XDD78487.1          K11911  116.23   15.6   6.8e-05 type VI secretion system protein VasL
+  XDD78487.1          K12284  106.40   15.1   0.00014 MSHA biogenesis protein MshN
+  XDD78487.1          K12065  116.73   13.4   0.00036 conjugal transfer pilus assembly protein TraB
+  XDD78487.1          K02496   76.70   12.4   0.00072 uroporphyrin-III C-methyltransferase [EC:2.1.1.107]
+  XDD78487.1          K02450  381.07   11.2    0.0015 general secretion pathway protein A
+  XDD78509.1          K15279  178.20   13.6   0.00024 solute carrier family 35 (GDP-fucose transporter), member C1
+  XDD78509.1          K06078   33.77   13.2    0.0011 murein lipoprotein
+  XDD78509.1          K06080   67.77   13.0     0.001 RcsF protein
+  XDD78509.1          K12205   51.80   12.5     0.001 defect in organelle trafficking protein DotD
+  XDD78666.1          K20926  624.47   11.3    0.0013 cellobiuronic acid synthase [EC:2.4.1.-]
+  XDD78779.1          K22719  165.50   18.9   6.1e-06 murein hydrolase activator
+  XDD78779.1          K05636 2434.63   11.1   0.00057 laminin, beta 1
+  XDD78779.1          K20899  315.67   10.9    0.0012 guanylate-binding protein 1/3/4/7
+  XDD78779.1          K00938  133.63   10.4    0.0032 phosphomevalonate kinase [EC:2.7.4.2]
+  XDD78779.1          K20897  976.80    9.5    0.0032 guanylate-binding protein 2
+  XDD78779.1          K11974  335.67    9.1    0.0031 E3 ubiquitin-protein ligase RNF31 [EC:2.3.2.31]
+  XDD78779.1          K11499  360.77    9.1    0.0015 centromere protein F
+  XDD78779.1          K05802  534.13    8.7    0.0064 potassium-dependent mechanosensitive channel
+  XDD78779.1          K03174  623.87    7.6     0.017 TNF receptor-associated factor 3
+  XDD78779.1          K04988 1311.70    7.2    0.0052 polycystin 1L2
+  XDD78779.1          K06243 2745.37    5.1      0.03 laminin, beta 2
+  XDD78779.1          K13285  167.10    5.0      0.11 invasin B
+  XDD78779.1          K05635 1727.67    3.4      0.11 laminin, gamma 1
+  XDD78779.1          K05637 1362.93    3.3     0.071 laminin, alpha 1/2
+  XDD78779.1          K16468  209.63    2.3      0.57 centrobin
+  XDD78779.1          K06245 2322.80    0.7      0.55 laminin, beta 4
+  XDD78897.1          K18918   40.57   19.6   8.2e-06 RHH-type transcriptional regulator, rel operon repressor / antitoxin RelB
+  XDD78897.1          K12213  107.40   11.3    0.0016 intracellular multiplication protein IcmK
+  XDD78949.1          K13630   44.03   14.8   0.00027 multiple antibiotic resistance protein MarB
+  XDD78979.1          K07349  123.20  104.8   4.8e-32 minor fimbrial subunit
+  XDD78979.1          K07345   83.37   21.1   2.6e-06 major type 1 subunit fimbrin (pilin)
+  XDD78980.1          K07345   83.37   30.7   3.2e-09 major type 1 subunit fimbrin (pilin)
+  XDD78980.1          K07355  159.43   14.6   0.00017 fimbrial-like protein
+  XDD78980.1          K07352  226.00   14.1   0.00029 type 1 fimbrial protein
+  XDD78981.1          K03192   53.87   13.5   0.00035 urease accessory protein
+  XDD79007.1          K07803   78.70   12.7    0.0009 zinc resistance-associated protein
+  XDD79007.1          K03991  265.43   11.3    0.0017 mannose-binding lectin
+  XDD79007.1          K24212  244.77    8.2     0.013 complement C1q and tumor necrosis factor-related protein 5
+  XDD79007.1          K19459  358.87    6.7     0.031 Lymphocryptovirus latent membrane protein 1
+  XDD79007.1          K10062  256.30    5.4     0.043 collectin sub-family member 12
+  XDD79007.1          K07296  258.00    5.1      0.13 adiponectin
+  XDD79007.1          K06558  232.70    4.1      0.17 macrophage scavenger receptor 1
+  XDD79007.1          K22414  120.03    2.9      0.68 polymerase delta-interacting protein 3
+  XDD79007.1          K24213  277.60    2.1      0.69 complement C1q and tumor necrosis factor-related protein 9
+  XDD79007.1          K08133 1654.77    1.8      0.32 collagen type XIV alpha
+  XDD79007.1          K16364  283.67    1.4       1.1 gliomedin
+  XDD79007.1          K16335  992.83    0.4       1.9 CREB-regulated transcription coactivator
+  XDD79007.1          K08132 1601.73    0.4      0.39 collagen type XII alpha
+  XDD79274.1          K02451   53.10   23.8   4.3e-07 general secretion pathway protein B
+  XDD79274.1          K08394  431.37   21.7   8.9e-07 Mas-related G protein-coupled receptor member F
+  XDD79274.1          K22793  365.13   18.1   1.2e-05 Mas-related G protein-coupled receptor member H
+  XDD79274.1          K03195  222.57   15.7   9.4e-05 type IV secretion system protein VirB10
+  XDD79274.1          K04303  361.67   14.5   0.00013 proto-oncogene Mas
+  XDD79274.1          K08396  342.07   14.3   0.00016 Mas-related G protein-coupled receptor member X
+  XDD79274.1          K08392  350.67   14.2   0.00018 Mas-related G protein-coupled receptor member D
+  XDD79274.1          K04324  456.97   13.0   0.00047 Mas-related G-protein coupled receptor MRG
+  XDD79274.1          K04221  537.10    9.9    0.0038 somatostatin receptor 5
+  XDD79307.1          K07489  123.30   14.6   0.00023 transposase
+  XDD79307.1          K08285 1279.63   11.2    0.0009 midline 1 [EC:2.3.2.27]
+  XDD79307.1          K07485   66.80   10.9    0.0011 transposase
+  XDD79307.1          K10647 1296.13   10.6    0.0011 midline 2 [EC:2.3.2.27]
+  XDD79307.1          K11247  194.63   10.3    0.0031 endophilin-A
+  XDD79307.1          K07070   34.73    3.7      0.71 uncharacterized protein
+  XDD79553.1          K03503  126.40   26.3   7.1e-08 DNA polymerase V [EC:3.4.21.-]
+  XDD79561.1          K17723  453.50   13.1   0.00035 dihydropyrimidine dehydrogenase (NAD+) subunit PreA [EC:1.3.1.1]
+  XDD79561.1          K19644       -   12.2    0.0011 dihydrofolate reductase (trimethoprim resistance protein) [EC:1.5.1.3]
+  XDD79562.1          K14333  423.00   11.1    0.0014 2,3-dihydroxybenzoate decarboxylase [EC:4.1.1.46]
+* XDD79695.1          K21975   31.23  103.0   1.1e-31 probable RcsB/C two-component-system connector
+  XDD79695.1          K07116  428.07   11.8   0.00054 acyl-homoserine-lactone acylase [EC:3.5.1.97]
+  XDD79800.1          K11572   69.00   17.1   3.4e-05 DASH complex subunit SPC19
+  XDD79800.1          K02171   46.27   14.2   0.00036 BlaI family transcriptional regulator, penicillinase repressor
+  XDD79800.1          K06240 1569.63    8.5    0.0017 laminin, alpha 3/5
+  XDD79803.1          K13290  454.73   13.2   0.00035 serine---pyruvate transaminase [EC:2.6.1.51]
+  XDD79803.1          K02356  144.57   11.7    0.0011 elongation factor P
+  XDD79834.1          K26025  401.97   12.4   0.00087 Lyssavirus matrix protein
+  XDD79834.1          K10035   97.80   11.9    0.0016 C-X-C motif chemokine 16
+  XDD79834.1          K23106   33.77   11.1    0.0037 hepcidin
+  XDD79834.1          K17686  813.07    8.6    0.0051 P-type Cu+ transporter [EC:7.2.2.8]
+  XDD79834.1          K10657  139.80    7.5     0.022 E3 ubiquitin-protein ligase MARCH2/3 [EC:2.3.2.27]
+  XDD79834.1          K14445  260.17    7.0     0.021 solute carrier family 13 (sodium-dependent dicarboxylate transporter), member 2/3/5
+  XDD79834.1          K13754  246.70    6.7     0.022 solute carrier family 24 (sodium/potassium/calcium exchanger), member 6
+  XDD79834.1          K17352  379.43    3.7       0.3 tetraspanin-11
+  XDD79834.1          K07333  102.47    2.8      0.38 archaeal flagellar protein FlaJ
+  XDD79843.1          K18918   40.57   13.8   0.00051 RHH-type transcriptional regulator, rel operon repressor / antitoxin RelB
+  XDD79943.1          K05570   83.83   10.3    0.0066 multicomponent Na+:H+ antiporter subunit F
+  XDD79943.1          K06571  295.50    6.6     0.049 tetraspanin-7
+  XDD79943.1          K06497  245.40    4.4      0.26 CD63 antigen
+  XDD79943.1          K03571   28.70    4.3      0.38 rod shape-determining protein MreD
+  XDD79943.1          K11936  301.60    3.5      0.26 poly-beta-1,6-N-acetyl-D-glucosamine synthase [EC:2.4.1.-]
+  XDD79943.1          K07090   38.53    3.2      0.46 uncharacterized protein
+  XDD79943.1          K22452  155.57    2.2       0.6 protein-glutamine gamma-glutamyltransferase [EC:2.3.2.13]
+  XDD79943.1          K01421  123.40    2.0      0.61 putative membrane protein
+  XDD79943.1          K19995   40.00    1.8       1.5 secretory carrier-associated membrane protein
+  XDD79943.1          K21306  299.70    1.7      0.64 dolichyl-phosphooligosaccharide-protein glycotransferase [EC:2.4.99.21]
+  XDD79943.1          K17296  449.00    1.2       2.1 tetraspanin-14
+  XDD79943.1          K07112   25.80    0.0       6.3 uncharacterized protein
+  XDD79961.1          K21460  497.63   15.5   7.2e-05 L-tyrosine C(3)-methyltransferase [EC:2.1.1.304]
+  XDD79961.1          K10440  320.40   10.2    0.0023 ribose transport system permease protein
+  XDD79969.1          K12291   63.53   16.7   5.2e-05 pilus assembly protein HofP
+  XDD80004.1          K20724   41.73    9.7    0.0059 transmembrane protein 33
+  XDD80004.1          K25151  228.77    9.4    0.0039 gliding motility-associated transport system permease protein
+  XDD80004.1          K03588  347.90    6.6     0.029 peptidoglycan glycosyltransferase [EC:2.4.99.28]
+  XDD80014.1          K23255   28.03   12.8    0.0011 archaeal type IV pilus assembly protein PilA
+  XDD80014.1          K24847  672.73   10.0    0.0023 23S rRNA 5-hydroxycytidine C2501 synthase
+  XDD80022.1          K04203  475.73   11.1    0.0016 melanocortin 5 receptor
+  XDD80022.1          K04200  399.97   11.0    0.0018 melanocortin 2 receptor
+  XDD80022.1          K13505  215.33    8.4     0.018 vesicle-associated membrane protein 3
+  XDD80040.1          K11934  171.90   16.9   6.1e-05 outer membrane protein X
+  XDD80040.1          K20481   73.77   12.5    0.0012 regulatory peptide NprX
+* XDD80151.1          K21975   31.23   38.8   1.2e-11 probable RcsB/C two-component-system connector
+  XDD80151.1          K13678  273.17   12.5   0.00068 1,2-diacylglycerol-3-alpha-glucose alpha-1,2-galactosyltransferase [EC:2.4.1.-]
+  XDD80157.1          K22650  148.40   19.4   6.9e-06 LuxR family transcriptional regulator, regulator of transport and utilization of aryl beta-glucosides
+  XDD80157.1          K20264  241.93   16.7   4.8e-05 two-component system, NarL family, response regulator FusR
+  XDD80157.1          K07688  212.63   14.8   0.00015 two-component system, NarL family, response regulator, fimbrial Z protein, FimZ
+  XDD80157.1          K21901  212.43   14.7   0.00025 LuxR family transcriptional regulator, dicarboxylate transport regulator
+  XDD80157.1          K14979  252.30   13.5    0.0005 two-component system, LuxR family, secretion system response regulator SsrB
+  XDD80157.1          K07686  261.13   12.7   0.00081 two-component system, NarL family, uhpT operon response regulator UhpA
+  XDD80173.1          K14479  236.30   14.8   0.00022 procyclin
+  XDD80173.1          K14027  304.20    7.5     0.025 homocysteine-responsive endoplasmic reticulum-resident ubiquitin-like domain member 1 protein
+  XDD80173.1          K12082  597.67    7.2     0.026 type IV secretion system protein PtlG
+  XDD80173.1          K07279 1634.37    6.3     0.018 autotransporter family porin
+  XDD80173.1          K26412  812.20    4.0      0.15 FH2 domain-containing protein 1
+  XDD80173.1          K18461  125.73    3.6      0.29 WAS protein family homolog 1
+  XDD80173.1          K20479  887.03    3.5      0.21 WASP homolog-associated protein with actin, membranes and microtubules
+  XDD80173.1          K23957  611.33    1.3       0.7 formic-like protein
+  XDD80173.1          K24045  873.63    0.9       1.1 junction-mediating and -regulatory protein
+  XDD80173.1          K12681 2042.30    0.5       1.3 pertactin
+  XDD80173.1          K04512  700.53    0.2       1.2 dishevelled associated activator of morphogenesis
+  XDD80188.1          K10906  136.87  113.0   1.7e-34 exodeoxyribonuclease VIII [EC:3.1.11.-]
+  XDD80188.1          K10347  114.17   11.3   0.00091 leucine-rich repeat-containing protein 41
+  XDD80188.1          K13041  243.73   10.8    0.0032 two-component system, LuxR family, response regulator TtrR
+  XDD80188.1          K18303 1441.17   10.3    0.0012 multidrug efflux pump
+  XDD80309.1          K16479  107.60   15.0     6e-05 outer dense fiber protein 2
+  XDD80309.1          K20913  903.30   11.8   0.00043 caspase recruitment domain-containing protein 14
+  XDD80319.1          K06781  472.93   11.1    0.0013 cell adhesion molecule 1
+  XDD80319.1          K03320  155.17    9.4    0.0042 ammonium transporter, Amt family
+  XDD80319.1          K03301  117.40    6.4     0.034 ATP:ADP antiporter, AAA family
+  XDD80319.1          K25147  134.37    3.9       0.2 beta-exotoxin I transport system permease protein
+  XDD80319.1          K16919   69.07    3.8      0.35 acetoin utilization transport system permease protein
+  XDD80319.1          K08202  608.30    0.3         2 MFS transporter, OCT family, solute carrier family 22 (organic cation transporter), member 4/5/21
+  XDD80322.1          K10911   82.87   12.8    0.0014 two-component system, phosphorelay protein LuxU
+  XDD80323.1          K22577       -   12.0    0.0014 (+)-O-methylkolavelool synthase [EC:2.1.1.347]
+  XDD80338.1          K10725  196.53   18.3   9.5e-06 archaeal cell division control protein 6
+  XDD80338.1          K03196  292.20   17.0   2.7e-05 type IV secretion system protein VirB11 [EC:7.4.2.8]
+  XDD80338.1          K10760  268.53   16.8   3.5e-05 adenylate dimethylallyltransferase (cytokinin synthase) [EC:2.5.1.27 2.5.1.112]
+  XDD80338.1          K07853  361.10   15.5    0.0001 Ras-like protein family member 11B
+  XDD80338.1          K12646  873.47   15.3   3.7e-05 ATP-dependent RNA helicase DDX58 [EC:5.6.2.6]
+  XDD80338.1          K20527  288.93   15.1   8.7e-05 type IV secretion system protein TrbB [EC:7.4.2.8]
+  XDD80338.1          K03544  143.47   15.1   9.3e-05 ATP-dependent Clp protease ATP-binding subunit ClpX
+  XDD80338.1          K02283  323.60   15.1   8.4e-05 pilus assembly protein CpaF [EC:7.4.2.8]
+  XDD80338.1          K00791  184.87   15.1   0.00011 tRNA dimethylallyltransferase [EC:2.5.1.75]
+  XDD80338.1          K03696 1069.00   14.5   0.00011 ATP-dependent Clp protease ATP-binding subunit ClpC
+  XDD80338.1          K12203  321.87   14.0   0.00022 defect in organelle trafficking protein DotB [EC:7.2.4.8]
+  XDD80338.1          K07321  113.13   13.7   0.00036 CO dehydrogenase maturation factor
+  XDD80338.1          K02315  148.97   13.5   0.00026 DNA replication protein DnaC
+  XDD80338.1          K00944  354.97   13.5   0.00033 nucleoside-triphosphate--adenylate kinase [EC:2.7.4.10]
+  XDD80338.1          K09882  170.70   13.2   0.00044 cobaltochelatase CobS [EC:6.6.1.2]
+  XDD80338.1          K07472  622.23   13.0   0.00042 TBP-interacting protein
+  XDD80338.1          K12647  945.80   12.9   0.00025 interferon-induced helicase C domain-containing protein 1 [EC:5.6.2.6]
+  XDD80338.1          K15587  336.93   12.4   0.00079 nickel transport system ATP-binding protein [EC:7.2.2.11]
+  XDD80338.1          K07332  380.60   12.4    0.0005 archaeal flagellar protein FlaI
+  XDD80338.1          K07838  354.73   12.2     0.001 Ras-related protein Rap-2B
+  XDD80338.1          K11592  303.73   12.1   0.00037 endoribonuclease Dicer [EC:3.1.26.-]
+  XDD80338.1          K27762  382.70   12.0    0.0012 GTPase IMAP family member 6
+  XDD80338.1          K04076  399.63   11.8   0.00081 ATP-dependent Lon protease [EC:3.4.21.53]
+  XDD80338.1          K15254  585.03   11.6   0.00056 DNA helicase B [EC:5.6.2.3]
+  XDD80338.1          K13892  911.33   11.6   0.00085 glutathione transport system ATP-binding protein
+  XDD80338.1          K03697  953.70   11.6   0.00073 ATP-dependent Clp protease ATP-binding subunit ClpE
+  XDD80338.1          K11908  459.53   11.5    0.0009 sigma-54 dependent transcriptional regulator
+  XDD80338.1          K22871  180.17   11.4    0.0019 adenylate dimethylallyltransferase [EC:2.5.1.27]
+  XDD80338.1          K13896  820.50   11.4     0.001 microcin C transport system ATP-binding protein
+  XDD80338.1          K18216  820.97   11.2   0.00093 ATP-binding cassette, subfamily B, tetracycline resistant protein
+  XDD80338.1          K25503  236.83   11.0    0.0018 DNA import protein CedB
+  XDD80338.1          K24821  854.87   11.0    0.0011 ATP-binding cassette, subfamily B, heavy metal transporter
+  XDD80338.1          K07331  134.07   11.0    0.0024 archaeal flagellar protein FlaH
+  XDD80338.1          K18889  662.60   10.8    0.0015 ATP-binding cassette, subfamily B, multidrug efflux pump
+  XDD80338.1          K16185  171.53   10.7     0.002 Ras-related GTP-binding protein A/B
+  XDD80338.1          K18890  713.17   10.6    0.0015 ATP-binding cassette, subfamily B, multidrug efflux pump
+  XDD80338.1          K11907  996.83   10.6    0.0013 type VI secretion system protein VasG
+  XDD80338.1          K03694  915.37   10.5    0.0014 ATP-dependent Clp protease ATP-binding subunit ClpA
+  XDD80338.1          K12063  237.40   10.1    0.0016 conjugal transfer ATP-binding protein TraC
+  XDD80338.1          K18892  801.97   10.0    0.0022 ATP-binding cassette, subfamily B, multidrug efflux pump
+  XDD80338.1          K10408 2830.87   10.0   0.00051 dynein axonemal heavy chain
+  XDD80338.1          K05678  478.77    9.7    0.0027 ATP-binding cassette, subfamily D (ALD), member 4 [EC:7.6.2.8]
+  XDD80338.1          K08844 1283.43    9.4    0.0013 leucine-rich repeat kinase 2 [EC:2.7.11.1]
+  XDD80338.1          K05668 1932.60    8.6    0.0032 ATP-binding cassette, subfamily C (CFTR/MRP), member 5
+  XDD80339.1          K28372  420.33   14.3    0.0002 UDP-N-acetylglucosamine 4,6-dehydratase [EC:4.2.1.135]
+  XDD80373.1          K23375  377.00   12.8   0.00042 staphyloferrin B/achromobactin synthase [EC:6.3.2.56 6.3.2.-]
+  XDD80384.1          K13657  302.37   10.9    0.0018 alpha-1,3-mannosyltransferase [EC:2.4.1.252]
+  XDD80388.1          K10360  860.87    8.7    0.0024 myosin IX
+  XDD80422.1          K03079  143.80   10.9    0.0022 L-ribulose-5-phosphate 3-epimerase [EC:5.1.3.22]

@@ -1,0 +1,16 @@
+.*
+!.gitignore
+!.gitmodules
+*__pycache__*
+
+data
+kofamdb
+pfamdb
+
+tmp
+
+*.pt
+
+*datasets
+
+ncbi_data

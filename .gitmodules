@@ -1,0 +1,12 @@
+[submodule "DeepSecE"]
+	path = DeepSecE
+	url = https://github.com/zhangyumeng1sjtu/DeepSecE.git
+	branch = main
+[submodule "kofam_scan"]
+	path = kofam_scan
+	url = https://github.com/takaram/kofam_scan.git
+	branch = master
+[submodule "pfam_scan"]
+	path = pfam_scan
+	url = https://github.com/aziele/pfam_scan.git
+	branch = main
